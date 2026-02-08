@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Form</title>
+</head>
+<body>
+
+<h3>Registration Form</h3>
+
+<form>
+    <label>Username:</label><br>
+    <input type="text" id="username" placeholder="Enter username"><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" id="password" placeholder="Enter password"><br><br>
+
+    <button type="button" onclick="submitForm()">Submit</button>
+</form>
+
+<p id="result"></p>
+
+<script>
+    function submitForm() {
+        let user = document.getElementById("username").value;
+        let pass = document.getElementById("password").value;
+
+        if (user === "" || pass === "") {
+            document.getElementById("result").innerHTML = "❌ Please fill all fields";
+        } else {
+            document.getElementById("result").innerHTML =
+                "✅ Welcome, " + user + "!";
+        }
+    }
+</script>
+
+</body>
+</html>
